@@ -1,0 +1,77 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #111;
+    color: white;
+    text-align: center;
+}
+
+header {
+    padding: 70px 20px;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+h1 {
+    margin: 0;
+    font-size: 42px;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 25px;
+    background: white;
+    color: black;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: black;
+    color: white;
+}
+
+section {
+    padding: 60px 20px;
+}
+
+h2 {
+    margin-bottom: 25px;
+    font-size: 28px;
+}
+
+.skill-box span {
+    display: inline-block;
+    background: #333;
+    padding: 10px 18px;
+    margin: 8px;
+    border-radius: 25px;
+}
+
+.card {
+    background: #222;
+    padding: 25px;
+    border-radius: 15px;
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+.card a {
+    display: inline-block;
+    margin-top: 10px;
+    color: #667eea;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.card a:hover {
+    text-decoration: underline;
+}
+
+footer {
+    background: #000;
+    padding: 20px;
+    font-size: 14px;
+}
